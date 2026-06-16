@@ -1,0 +1,52 @@
+# LLM & Agents
+openai
+langchain
+langchain-core
+langchain-community
+langgraph
+
+# Search Tool
+tavily-python
+
+# Web Scraping
+beautifulsoup4
+lxml
+requests
+
+# Backend
+fastapi
+uvicorn
+
+# Database
+sqlalchemy
+psycopg2-binary
+
+# Environment Variables
+python-dotenv
+
+# Data Validation
+pydantic
+
+# Async Support
+aiohttp
+httpx
+
+# Token Counting
+tiktoken
+
+# Report Generation
+markdown
+
+# Utilities
+python-multipart
+jinja2
+
+# Logging & Monitoring
+loguru
+
+# Optional Memory / RAG
+faiss-cpu
+sentence-transformers
+
+# Development
+pytest
